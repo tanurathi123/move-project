@@ -1,0 +1,91 @@
+:root {
+
+  --green: #00ed82;
+  --white: #ffffff;
+  --black: #000000;
+}
+
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+}
+
+/* Header section start  */
+
+.header {
+  /* border: 2px solid yellow; */
+  background-image: url("../images/header.jpg");
+  height: 100vh;
+  color: var(--white);
+}
+/* 00ed82 */
+
+#navbar {
+  /* border: 2px solid red; */
+  text-align: right;
+  padding: 15px 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.header-texts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.h-text-1{
+    margin-top: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--green);
+}
+
+.header-logo{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.header-logo img{
+    width: 250px;
+}
+
+.h-text-2{
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.h-text-3{
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.header-btn{
+    margin-top: 15px;
+    padding: 15px 35px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.4s ease;
+}
+
+.header-btn:hover{
+    color: var(--white);
+    background-color: #030303c5;
+}
+
+.h-text-4{
+    margin-top: 10px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #ffffffd5;
+}
+
+/* Header section end  */
